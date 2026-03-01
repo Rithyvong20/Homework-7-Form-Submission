@@ -1,24 +1,40 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
   <title>Profile</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
-  <div class="w-full max-w-lg bg-white p-6 rounded-lg shadow">
-    <h1 class="text-2xl font-bold mb-4">Welcome, {{fullName}}!</h1>
+<body class="bg-white min-h-screen flex items-center justify-center">
 
-    <div class="space-y-1 mb-4">
-      <p><span class="font-semibold">Email:</span> {{email}}</p>
-      <p><span class="font-semibold">Course:</span> {{courseTrack}}</p>
-    </div>
+  <div class="w-full max-w-md text-center p-8">
 
-    <img src="{{imagePath}}" alt="profile" class="w-48 h-48 object-cover rounded border mb-4" />
+    <img
+      src="{{imagePath}}"
+      alt="profile"
+      class="w-32 h-32 object-cover rounded-full mx-auto mb-6 border"
+    />
 
-    <a href="/register" class="text-blue-600 underline">Back</a>
+    <h1 class="text-xl font-semibold text-slate-800">
+      {{fullName}}
+    </h1>
+
+    <p class="text-slate-600 mt-1">
+      {{email}}
+    </p>
+
+    <p class="text-slate-500 text-sm mt-2">
+      {{courseTrack}}
+    </p>
+
+    <a
+      href="/register"
+      class="inline-block mt-6 text-sm text-slate-700 underline">
+      Register another user
+    </a>
+
   </div>
+
 </body>
 </html>

@@ -1,33 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
   <title>Register</title>
   <script src="https://cdn.tailwindcss.com"></script>
 </head>
 
-<body class="bg-gray-100 min-h-screen flex items-center justify-center p-4">
-  <div class="w-full max-w-lg bg-white p-6 rounded-lg shadow">
-    <h1 class="text-2xl font-bold mb-4">Register</h1>
+<body class="bg-slate-50 min-h-screen flex items-center justify-center">
 
-    <form action="/register" method="POST" enctype="multipart/form-data" class="space-y-4">
+  <div class="w-full max-w-md bg-white p-8 rounded-2xl shadow-md">
+
+    <h1 class="text-2xl font-semibold text-slate-800 mb-6 text-center">
+      Create Account
+    </h1>
+
+    <form action="/register" method="POST" enctype="multipart/form-data" class="space-y-5">
+
       <div>
-        <label class="block text-sm font-medium mb-1">Full Name</label>
-        <input name="fullName" type="text" required
-          class="w-full border rounded p-2" />
+        <input
+          name="fullName"
+          type="text"
+          placeholder="Full Name"
+          required
+          class="w-full border-b border-slate-300 focus:border-black outline-none py-2"
+        />
       </div>
 
       <div>
-        <label class="block text-sm font-medium mb-1">Email</label>
-        <input name="email" type="email" required
-          class="w-full border rounded p-2" />
+        <input
+          name="email"
+          type="email"
+          placeholder="Email Address"
+          required
+          class="w-full border-b border-slate-300 focus:border-black outline-none py-2"
+        />
       </div>
 
       <div>
-        <label class="block text-sm font-medium mb-1">Course Track</label>
-        <select name="courseTrack" required class="w-full border rounded p-2">
-          <option value="">Select</option>
+        <select
+          name="courseTrack"
+          required
+          class="w-full border-b border-slate-300 focus:border-black outline-none py-2 bg-transparent"
+        >
+          <option value="">Select Course Track</option>
           <option>Web Dev</option>
           <option>Data Science</option>
           <option>UX Design</option>
@@ -35,14 +50,23 @@
       </div>
 
       <div>
-        <label class="block text-sm font-medium mb-1">Profile Picture</label>
-        <input name="profilePic" type="file" accept=".jpg,.jpeg,.png" required />
+        <input
+          name="profilePic"
+          type="file"
+          accept=".jpg,.jpeg,.png"
+          required
+          class="text-sm"
+        />
       </div>
 
-      <button class="w-full bg-black text-white rounded p-2">
-        Submit
+      <button
+        class="w-full bg-slate-900 text-white py-2 rounded-lg hover:bg-slate-700 transition">
+        Register
       </button>
+
     </form>
+
   </div>
+
 </body>
 </html>
